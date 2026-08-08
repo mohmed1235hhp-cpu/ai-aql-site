@@ -2,32 +2,55 @@ import { createFileRoute } from "@tanstack/react-router";
 
 import { Reveal } from "@/components/Reveal";
 import { PhoneFrame } from "@/components/PhoneFrame";
-import logo from "@/assets/aql-logo.png.asset.json";
-import logoVideo from "@/assets/logo-ending.mp4.asset.json";
-import logoPoster from "@/assets/logo-poster.jpg.asset.json";
-import s1 from "@/assets/shots/shot-1.png.asset.json";
-import s3 from "@/assets/shots/shot-3.png.asset.json";
-import s4 from "@/assets/shots/shot-4.png.asset.json";
-import s5 from "@/assets/shots/shot-5.png.asset.json";
-import s6 from "@/assets/shots/shot-6.png.asset.json";
-import s7 from "@/assets/shots/shot-7.png.asset.json";
-import s8 from "@/assets/shots/shot-8.png.asset.json";
-import s9 from "@/assets/shots/shot-9.png.asset.json";
-import s10 from "@/assets/shots/shot-10.png.asset.json";
-import s11 from "@/assets/shots/shot-11.png.asset.json";
-import s13 from "@/assets/shots/shot-13.png.asset.json";
-import s14 from "@/assets/shots/shot-14.png.asset.json";
-import s15 from "@/assets/shots/shot-15.png.asset.json";
-import s17 from "@/assets/shots/shot-17.png.asset.json";
-import s12 from "@/assets/shots/shot-12.png.asset.json";
-import s16 from "@/assets/shots/shot-16.png.asset.json";
-import s18 from "@/assets/shots/shot-18.png.asset.json";
-import s19 from "@/assets/shots/shot-19.png.asset.json";
-import s20 from "@/assets/shots/shot-20.png.asset.json";
-import s23 from "@/assets/shots/shot-23.png.asset.json";
-import s24 from "@/assets/shots/shot-24.png.asset.json";
-import sAccount from "@/assets/shots/shot-21.png.asset.json";
-import sSubs from "@/assets/shots/shot-22.png.asset.json";
+import logoSrc from "@/assets/aql-logo.png";
+import s1Src from "@/assets/shots/real-01.jpg";
+import s3Src from "@/assets/shots/real-02.jpg";
+import s4Src from "@/assets/shots/real-03.jpg";
+import s5Src from "@/assets/shots/real-04.jpg";
+import s6Src from "@/assets/shots/real-05.jpg";
+import s7Src from "@/assets/shots/real-06.jpg";
+import s8Src from "@/assets/shots/real-07.jpg";
+import s9Src from "@/assets/shots/real-08.jpg";
+import s10Src from "@/assets/shots/real-09.jpg";
+import s11Src from "@/assets/shots/real-10.jpg";
+import s13Src from "@/assets/shots/real-12.jpg";
+import s14Src from "@/assets/shots/real-13.jpg";
+import s15Src from "@/assets/shots/real-14.jpg";
+import s17Src from "@/assets/shots/real-16.jpg";
+import s12Src from "@/assets/shots/real-11.jpg";
+import s16Src from "@/assets/shots/real-15.jpg";
+import s18Src from "@/assets/shots/real-17.jpg";
+import s19Src from "@/assets/shots/real-01.jpg";
+import s20Src from "@/assets/shots/real-02.jpg";
+import s23Src from "@/assets/shots/real-03.jpg";
+import s24Src from "@/assets/shots/real-04.jpg";
+import sAccountSrc from "@/assets/shots/real-account.jpg";
+import sSubsSrc from "@/assets/shots/real-subs.png";
+
+const logo = { url: logoSrc };
+const s1 = { url: s1Src };
+const s3 = { url: s3Src };
+const s4 = { url: s4Src };
+const s5 = { url: s5Src };
+const s6 = { url: s6Src };
+const s7 = { url: s7Src };
+const s8 = { url: s8Src };
+const s9 = { url: s9Src };
+const s10 = { url: s10Src };
+const s11 = { url: s11Src };
+const s13 = { url: s13Src };
+const s14 = { url: s14Src };
+const s15 = { url: s15Src };
+const s17 = { url: s17Src };
+const s12 = { url: s12Src };
+const s16 = { url: s16Src };
+const s18 = { url: s18Src };
+const s19 = { url: s19Src };
+const s20 = { url: s20Src };
+const s23 = { url: s23Src };
+const s24 = { url: s24Src };
+const sAccount = { url: sAccountSrc };
+const sSubs = { url: sSubsSrc };
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -179,16 +202,11 @@ function Landing() {
                   aria-hidden
                   className="absolute -inset-10 rounded-full bg-[conic-gradient(from_0deg,var(--flow-1),var(--flow-2),var(--flow-3),var(--flow-4),var(--flow-1))] opacity-30 blur-3xl"
                 />
-                <div className="relative overflow-hidden rounded-[2rem] border border-gold/30 bg-black">
-                  <video
-                    src={logoVideo.url}
-                    poster={logoPoster.url}
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
+                <div className="relative overflow-hidden rounded-[2rem] border border-gold/30 bg-black p-10">
+                  <img
+                    src={logo.url}
+                    alt="AI Aql logo animation"
                     className="block w-full"
-                    aria-label="AI Aql logo animation"
                   />
                 </div>
               </div>
